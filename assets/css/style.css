@@ -1,0 +1,552 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+ 
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Cinzel", serif;
+}
+
+:root{
+    --padding-top: 80px;
+}
+
+.btn-black {
+      border: 0;
+            outline: none;
+            padding: 0.8rem 1.25rem;
+            border-radius: 8px;
+            background-color: black;
+            color: white;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            letter-spacing: 1px;
+
+            &:hover {
+                background-color: rgb(60, 60, 60);
+                transform: translateX(-1px);
+            }
+          } 
+
+
+header {
+   
+    nav{
+        position: fixed;
+        z-index: 1000;
+        background-color: black;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 1rem 1.5rem;
+
+        a{
+            text-decoration: none;
+            color: white;
+            font-size: 1.25rem;
+
+            &:hover{
+                color: blue;
+            }
+        }
+    }
+    .hero {
+        height: 100vh;
+        position: relative;
+
+        .slider-hero {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            overflow: hidden;
+            .slide {
+                min-width: 100%;
+                transition: 1s all;
+                 position: relative;
+                .overlay {
+                    position: absolute;
+                    content: '';
+                    background: rgba(0, 0, 0, 0.7);
+                    width: 100%;
+                    height: 100%;
+                    top: 0;
+                    left: 0;
+                    z-index: 10;
+                 
+                }
+                
+                img {
+                    object-fit: cover;
+                    width: 100%;
+                    height: 100%;
+                    
+                }
+                .text {
+                    position: absolute;
+                    top: 50%;
+                    left:50%;
+                    transform: translate(-50% , -50%);
+                    z-index: 2000;
+                    h1{
+                         font-weight: bold;
+                         color: white;
+                         font-size: 64px;
+                         max-width: 500px;
+                         text-align: center;
+                    }
+                }
+            }
+            .arrow-hero{
+                background-color: black;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 40px;
+                position: absolute;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 1rem;
+                 z-index: 100;
+                color: white;
+                .prevHero , .nextHero {
+                    cursor: pointer;
+                }
+                .circls {
+                    display: flex;
+                    gap: 1rem;
+                    span{
+                        width: 15px;
+                        height: 15px;
+                        border-radius: 50%;
+                      border: 1px solid white;
+                      cursor: pointer;
+                      &.active{
+                        background-color: white;
+                      }
+                    }
+                }
+                .play-stop {
+                    display: flex;
+                    margin-left: 1rem;
+                   
+                    .play , .stop {
+                        cursor: pointer;
+                    }
+                    .play {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+
+
+}
+
+.products {
+    padding-top: var(--padding-top);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+    h1 {
+       
+        width: max-content;
+        margin: 0 auto;
+        text-align: center;
+        position: relative;
+        text-transform: uppercase;
+        font-size: 2.25rem;
+              
+               &::after{
+            position: absolute;
+            content: '';
+            width: 0;
+            height: 1px;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: goldenrod;
+            visibility: hidden;
+            transition: 0.2s ease-in-out;
+          
+        }
+      
+        &:hover{
+            &::after{
+                visibility: visible;
+                width: 90%;
+            }
+        }
+      
+    }
+    .row-search {
+        padding-top: 2rem ;
+         width: 600px;
+        .formOne {
+            
+            display: flex;
+            justify-content:space-between;
+            align-items: center;
+            gap: 30px;
+
+
+            .one {
+                width: 150px;
+                .prices{
+                    cursor: pointer;
+                    width: 100%;
+                    border: none;
+                    outline: none;
+                    border-bottom: 1px solid black;
+                    padding-bottom: 1px;
+                     font-weight: bold;
+
+                    option{
+                        background-color: black;
+                        color: white;
+                         font-weight: bold;
+
+                    }
+                }
+            }
+            .two{
+             display: flex;
+            justify-content: center;
+            align-items: center;
+             gap: 30px;
+              .search-value {
+            border: 0;
+            outline: 0;
+            border-bottom: 1px solid gray;
+            width: 100%; 
+          }
+        /*     .search-btn {
+            border: 0;
+            outline: none;
+            padding: 0.8rem 1.25rem;
+            border-radius: 8px;
+            background-color: black;
+            color: white;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            letter-spacing: 1px;
+
+            &:hover {
+                background-color: rgb(60, 60, 60);
+                transform: translateX(-1px);
+            }
+          } */
+            }
+             
+
+         
+         
+        }
+    }
+    
+   .row-btn{
+          margin: 2rem auto;
+     ul {
+    display: flex;
+    justify-content: space-between;
+   
+    li {
+        list-style-type: none;
+        margin-right: 1rem;
+        padding: 1rem;
+        background-color: bisque;
+        border-radius: 8px;
+        cursor: pointer;
+
+        &.active {
+           background-color:rgb(242, 183, 111) ;
+            font-weight: bold;
+        }
+    }
+   
+ }
+    }
+ 
+
+.row { 
+ position: relative;
+ .slider {
+    max-width: 1200px;
+    width: 80vw;
+    margin: 0 auto;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+  
+   .slider-track{
+    display: flex;
+    
+
+    .slide {
+        min-width: 100%;
+        display: grid;
+        grid-template-columns: repeat(auto-fit , minmax(250px , 1fr));
+        justify-items: center;
+        row-gap: 24px;
+        transition: 0.9s all;
+        
+
+        .card {
+        padding: 0.5rem;
+        width: 90%;
+       max-width: 270px;
+       max-height: 332px;
+        min-height: 150px;
+      
+      /*   border: 1px solid gray; */
+        
+        flex-shrink: 0;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+          text-align: center;
+          gap: 16px;
+          overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+
+        img{
+            border-radius: 8px;
+            max-width: 100%;
+            max-height: 150px;
+            object-fit: contain;
+            transition: .3s all;
+
+            &:hover {
+                transform: scale(1.2);
+                
+            }
+        }
+        h2 {
+            font-weight: 400;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+           
+        }
+       
+       p.desc{
+        color: gray;
+       }
+       p.price{
+        font-weight: bold;
+        color: goldenrod;
+        margin-bottom: 16px;
+       }
+        
+    }
+    }
+   }
+    
+
+   
+}
+ .arrow {
+    position: absolute;
+    padding: 0 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    color:  gray;
+
+   .prev , .next {
+    cursor: pointer;
+   
+   }
+   .prev{
+    position: absolute;
+    left: -5%;
+   }
+   .next {
+    position: absolute;
+    right: -5%;
+   }
+   }
+}
+  
+}
+.subscribe{
+    padding-top: var(--padding-top);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+    form {
+         input {
+            margin-right: 2rem;
+            padding: 0.5rem;
+         }
+         button{
+            padding: 0.6rem 0.8rem;
+            border-radius: 0;
+           
+         }
+    }
+}
+
+footer{
+    margin-top: var(--padding-top);
+    padding: var(--padding-top) ;
+    background-color: #000;
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(250px , 1fr));
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+
+    ul{
+        max-width: 30%;
+       
+        li{
+            list-style: none;
+            margin: 1rem;
+       
+            a{
+                 color: #fff;
+                 text-decoration: none;
+
+                 &:hover {
+                    color: blue;
+                 }
+            }
+        }
+    }
+
+    .Viora-Store {
+           p {
+            margin: 1rem;
+        }
+    }
+}
+
+
+@media screen and (max-width: 992px) {
+    header{
+        nav{
+            h1 {
+                font-size: 1.50rem;
+            }
+        }
+
+         .hero {
+            padding-top: 64px;
+
+            .slider-hero {
+                .slide {
+                    .text{
+                        h1 {
+                            font-size: 2rem;
+                        }
+                    }
+                }
+    }
+         }
+    }
+
+    .products  {
+
+        h1{
+            font-size: 1.5rem;
+           
+        }
+        .row-search {
+            width: fit-content;
+
+            .formOne {
+                flex-wrap: wrap;
+                justify-content: center;
+
+            }
+        }
+
+         .row-btn {
+            padding: 0 1.25rem;
+            ul {
+                flex-wrap: wrap;
+                gap: 10px;
+
+                li {
+                    padding: 0.6rem;
+                    margin: 0;
+                }
+            }
+         }
+
+         .row {
+             .slider {
+                width: 100%;
+                .slider-track {
+                     .slide {
+                          grid-template-columns: repeat(2 , 1fr);
+                          
+
+                          
+                     }
+                }
+             }
+              .arrow {
+                .prev {
+                    left: 0;
+                }
+                .next {
+                    right: 0;
+                }
+              }
+         }
+    }
+
+    .subscribe {
+        text-align: center;
+        h1{
+            margin: 0 auto;
+        }
+
+        p {
+            padding: 0 24px;
+        }
+        form{
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            input {
+            margin-bottom: 2rem;
+          
+         }
+      
+        }
+    }
+
+    footer{
+        padding: 40px;
+        gap: 5%;
+        text-align: center;
+
+        ul {
+             margin: 0 auto;
+        }
+    }
+     
+}

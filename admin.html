@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/admin.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <header>
+        <nav>
+             <a href="./index.html">⬅️ Back to store</a>
+            <h1>Dashboard</h1>
+            
+        </nav>
+        
+    </header>
+    <main>
+        <section class="product-form">
+             
+            <form id="formProdact" class="formProdact">
+                  <h2>Product Form</h2>
+                   <div class="form-container">
+                       <div class="one">
+                  <label for="product-name">Enter product name :</label>
+                <input type="text" name="" id="product-name" required>
+                <label for="product-price">Enter product price :</label>
+                <input type="text" name="" id="product-price" required>
+                <label for="productCategory">choose your product category:</label>
+                <select id="category" required>
+                    <option value="" disabled>Select category:</option>
+                    <option value="Hours">Hours</option>
+                    <option value="Perfums">Perfums</option>
+                    <option value="Accessories">Accessories</option>
+                </select>
+               </div>
+                <div class="two">
+                <label for="description" >Descripe your product:</label>
+               <textarea placeholder="write a short description" id="description" style="width: 100%;"></textarea>
+                <label for="product-image">Enter url for product image :</label>
+                <input type="url" name="" id="product-image">
+                <input type="submit" value="Add product" class="btn1" id="btn1">
+               
+               
+                </div>
+                   </div>
+                
+
+            </form>
+             <div class="overlay hidden" id="overlay">
+                   <form id="formProdact" class="formProdact">
+                  <h2> Edit Product Form</h2>
+                   <div class="form-container">
+                       <div class="one">
+                  <label for="product-name">Enter product name :</label>
+                <input type="text" name="" id="product-name" required>
+                <label for="product-price">Enter product price :</label>
+                <input type="text" name="" id="product-price" required>
+                <label for="productCategory">choose your product category:</label>
+                <select id="category" required>
+                    <option value="" disabled>Select category:</option>
+                    <option value="Hours">Hours</option>
+                    <option value="Perfums">Perfums</option>
+                    <option value="Accessories">Accessories</option>
+                </select>
+               </div>
+                <div class="two">
+                <label for="description" >Descripe your product:</label>
+               <textarea placeholder="write a short description" id="description" style="width: 100%;"></textarea>
+                <label for="product-image">Enter url for product image :</label>
+                <input type="url" name="" id="product-image">
+                <div class="btns">
+                     <input type="submit" value="Update" class="btn2" id="btn2" >
+                <input type="submit" value="cancel" class="btn3" id="btn3" >
+                </div>
+               
+                </div>
+                   </div>
+                
+
+            </form>
+             </div>
+        </section>
+        <section class="product-table">
+            <h1>products table</h1>
+            <table id="tableProduct">
+                <thead>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                     <th>Image</th>
+                    <th>Action</th>
+                </thead>
+                <tbody>
+                
+                </tbody>
+            </table>
+            
+        </section>
+    </main>
+
+    <script src="./assets/js/admin.js"></script>
+</body>
+</html>

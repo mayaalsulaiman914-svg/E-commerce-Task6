@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav><h1>VIORA STORE</h1>
+        <a href="./admin.html"> Dashboard</a>    
+        </nav>
+        <div class="hero">
+            <div class="slider-hero" id="slider-hero">
+                <div class="slide" id="slide-hero"> <div class="overlay"></div>  <img src="./assets/img/the-luxury-list-boutique-store-thumbnail.jpg" > <div class="text"><h1>Then.  now. Forever .</h1></div></div>
+                <div class="slide" id="slide-hero"><div class="overlay"></div><img src="./assets/img/OIP (1).webp" > <div class="text"><h1>Elegance In Every Detail</h1></div></div>
+                <div class="slide" id="slide-hero"><div class="overlay"></div><img src="./assets/img/fashion_accessories.jpg" > <div class="text"><h1>Complete Your Look..</h1></div></div>
+
+                <div class="arrow-hero">
+                    <div class="prevHero" id="prevHero"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="circls">
+                       
+                    </div>
+                    <div class="nextHero" id="nextHero"><i class="fa-solid fa-angle-right"></i></div>
+                    <div class="play-stop"> <span class="stop" id="stop" title="stop"><i class="fa-solid fa-pause"></i></span> <span class="play" id="play" title="play"> <i class="fa-solid fa-play"></i> </span></div>
+            </div>
+            </div>
+               
+        </div>
+    </header>
+    <main>
+         <section class="products" id="products">
+        <h1>Featured products</h1>
+        <div class="row-search">
+            <form class="formOne" id="form">
+                 <div class="one">
+                    <select id="prices" class="prices">
+                        <option value="">Sort by price:</option>
+                        <option value="lower" id="lower"><i class="fa-solid fa-check"></i> low to highe </option>
+                        <option value="heigher"> <i class="fa-solid fa-check"></i> highe to low</option>
+                    </select>
+                </div>
+                <div class="two">
+                <input type="search" name="" id="search-value" class="search-value">
+                <input type="submit" value="search" class="btn-black">
+                </div>
+                
+            </form>
+        </div>
+        <div class="row-btn">
+              <ul class="btns-container">
+                <li class="btn active" data-target="all" id="all">show all</li>
+                <li class="btn" data-target="Hours" id="Hours">Hours</li>
+                <li class="btn" data-target="Perfums" id="Perfums">Perfums</li>
+                <li class="btn" data-target="Acessoris" id="Accessories">Accessories</li>
+            </ul>
+
+        </div>
+        <div class="row">
+            <div class="slider" id="slider">
+                <div class="slider-track" id="slider-track">
+               <!--  <div class="slide" id="slide"></div>
+                         
+                <div class="slide">
+                       
+                    </div>
+                <div class="slide">
+                     
+                    </div> -->
+                 
+            
+        </div>
+           
+             </div>
+           <div class="arrow">
+                    <div class="prev"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="next"><i class="fa-solid fa-angle-right"></i></div>
+            </div>
+        </div>
+      
+         
+    </section> 
+     <section class="subscribe" id="subscribe">
+        <h1>Subscribe to our emails</h1>
+        <p>Be the first to know about new ranges and exclusive offers.</p>
+        <form>
+            <input type="email" name="email" id="" placeholder="Email">
+            <button class="btn-black">subscribe</button>
+        </form>
+    </section>
+    </main>
+    <footer>
+        <div class="quick-links"><h2>Quick links</h2> <ul> <li><a href="">About us</a></li> <li><a href="">Contact us</a></li> <li><a href="#subscribe">Subscribe</a></li> </ul> </div>
+        <div class="categoris"> <h2>Categories</h2>
+        <ul><li><a href="#products">Hours</a></li>
+        <li><a href="#products">Perfums</a></li>
+        <li><a href="#products">Accessories</a></li>
+        </ul></div>
+         <div class="Viora-Store" >
+             <h2>Viora Store</h2>
+             <p>Phone:<br>1300 990 091</p>
+             <p>Address:<br>Unit 1/175 James Ruse Drive,Camellia NSW 2142</p> 
+        </div>
+    </footer> 
+ 
+    <script src="./assets/js/script.js" ></script>
+</body>
+</html>
